@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-012500-C749-RedOrderCopyOrBlueTriangleAtOmegaToOmega",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "730dc1d345864191111a53a584fa3d6bc51968410377a6acb6b92020d13d4a02",
+      "source": {
+        "revision": "febf877af3d9ce6b32e8d734ac901c6539445816",
+        "path": "README.md",
+        "sha256": "5f127cc7218258d9c093b5a1ae1f1bfd63b943d02fec75e2828d0b30dd764457",
+        "authors": [
+          "Paul Erdős",
+          "Richard Rado"
+        ],
+        "locator": "Specker, page 314, last substantive paragraph, the simplest undecided case. Erdős and Hajnal, 1971, page 22, section 3.2, Problem 7, restates the question.",
+        "prior_credit": "Specker identified this case after treating finite powers. The note added in proof credits C. C. Chang with the positive answer. A later Lean proof follows Jean A. Larson’s approach.\nSpecker 在处理有限次幂后指出此情形。校样附注记载 C. C. Chang 的正面解答。后来的 Lean 证明采用 Jean A. Larson 的方法。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $\\alpha=\\omega^\\omega$. Does every red–blue coloring of the unordered pairs of vertices admit either a red homogeneous subset of order type $\\alpha$ or a blue triangle? Equivalently, is $\\alpha\\to(\\alpha,3)^2$?",
+          "title": "Erdős Problem 590 on a red ordered copy or a blue triangle at omega to the omega",
+          "value": "This fixes the historical first limit-exponent case and records the order requirement that persists in the classification of countable partition ordinals."
+        },
+        "zh": {
+          "statement": "令 $\\alpha=\\omega^\\omega$。任意将顶点的无序对染成红色或蓝色，是否必有一个序型为 $\\alpha$ 的红色齐次子集，或一个蓝色三角形？等价地，是否有 $\\alpha\\to(\\alpha,3)^2$？",
+          "title": "Erdős 第 590 题的红色同序型子集或蓝色三角形",
+          "value": "固定首个历史上的极限指数情形，并保留可数划分序数分类中的同序型要求。"
+        }
+      }
+    }
+  }
 }
