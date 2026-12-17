@@ -1,3 +1,19 @@
+# Erdős Problem 590 on a red ordered copy or a blue triangle at omega to the omega
+
+## Original statement
+
+Let $\alpha=\omega^\omega$. Does every red–blue coloring of the unordered pairs of vertices admit either a red homogeneous subset of order type $\alpha$ or a blue triangle? Equivalently, is $\alpha\to(\alpha,3)^2$?
+
+## Source or original work
+
+Ernst Specker, Teilmengen von Mengen mit Relationen, page 314, the simplest undecided case. See also Erdős and Hajnal, Unsolved problems in set theory, page 22, Problem 7.
+
+## Definitions and assumptions
+
+The vertices form a well-ordered set of order type $\alpha$. Each unordered pair of distinct vertices has exactly one color. The red subset inherits the given order. A blue triangle consists of three distinct vertices with all three pairs blue.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
